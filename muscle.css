@@ -1,0 +1,338 @@
+body{
+    margin:0;
+}
+
+.header {
+    height: 500px;
+    background-color: aqua;
+    background-image: url(image/gym4.jpg);
+    background-size: contain;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: black;
+}
+
+.header-text h1 {
+    margin: 0;
+    font-size: 50px;
+}
+
+.header-text h2 {
+    margin: 5px 0 0;
+    font-size: 25px;
+}
+
+.header-text #line1 {
+    margin: 30px auto 0;
+    width: 1000px;
+    height: 2px;
+    background-color: white;
+}
+
+.header-text p {
+    margin: 5px 0 0;
+    font-size: 17px;
+}
+
+.intro{
+    margin: 0;
+    min-height: 150px;
+    background-color: lightgray;
+    display: flex;
+    align-items: center;
+   
+
+}
+
+.intro h2{
+    margin: 0;
+    padding-left: 80px;
+    margin-bottom: 20px;
+    margin-top: 20px;
+
+}
+
+#line3{
+    
+    width :97%;
+    height: 7px;
+    background-color: black;
+    margin-top: 30px;
+    margin-bottom: 30px;
+    
+}
+
+.benefit{
+    min-height: 1000px;
+    background-color: whitesmoke;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    padding-left: 50px;
+    padding-right: 50px;
+    justify-content:space-between;
+
+}
+
+
+
+.box{
+    
+    background-color: black;
+    
+    color: whitesmoke;
+    padding: 30px;
+    border-radius: 30px;
+    font-size: 20px;
+    padding-left: 40px;
+    padding-right: 40px;
+    
+    
+}
+
+
+
+
+.benefit-title h1{
+    margin: 0;
+    font-size: 60px;
+    padding-bottom: 10px;
+    align-self: center;
+    text-align: center;
+    padding-top: 30px;
+  
+}
+
+#line1{
+    
+    width :100%;
+    height: 7px;
+    background-color: black;
+    margin-top: 50px;
+    
+}
+
+
+
+.type{
+    min-height: 1500px;
+    background-color: whitesmoke;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+}
+
+.type-box{
+    
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    margin-right: 50px;
+    padding: 0 50px;
+    gap: 10px;
+}
+
+
+.type-title{
+    align-self: center;
+    margin-top: 20px;
+}
+
+.type-title h1{
+    margin: 0;
+    font-size: 60px;
+}
+
+.freeweightimg{
+    height: 200px;
+    width: 400px;
+    background: url(image/Muscle-2.png);
+    background-size: contain;
+    background-repeat: no-repeat;
+    float: left;
+    margin-right: 50px;
+    
+}
+
+.bodyweightimg{
+    height: 200px;
+    width: 400px;
+    background: url(image/Muscle-3.png);
+    background-size: contain;
+    background-repeat: no-repeat;
+    float: left;
+    margin-left: 50px;
+    
+}
+
+.resistanceimg{
+    height: 200px;
+    width: 400px;
+    background: url(image/Muscle-4.png);
+    background-size: contain;
+    background-repeat: no-repeat;
+    float: left;
+    margin-right: 50px;
+    
+}
+
+.compoundimg{
+    height: 250px;
+    width: 400px;
+    background: url(image/Muscle-5.png);
+    background-size: contain;
+    background-repeat: no-repeat;
+    float: left;
+    margin-left: 50px;
+    
+}
+
+.isolationimg{
+    height: 200px;
+    width: 400px;
+    background: url(image/Muscle-6.png);
+    background-size: contain;
+    background-repeat: no-repeat;
+    float: left;
+    margin-right: 50px;
+    
+}
+
+
+
+.freeweight-text{
+    
+width: 50%;
+font-size: 20px;
+}
+
+.bodyweight-text{
+    
+width: 50%;
+font-size: 20px;
+}
+
+.resistance-text{
+    
+width: 50%;
+font-size: 20px;
+}
+
+.compound-text{
+    
+width: 50%;
+font-size: 20px;
+
+}
+
+.isolation-text{
+    
+width: 50%;
+font-size: 20px;
+
+}
+
+#bodyweight{
+    
+    flex-direction: row-reverse
+}
+
+#compound{
+   
+    flex-direction: row-reverse
+}
+
+#line2{
+    
+    width :97%;
+    height: 7px;
+    background-color: black;
+    margin-top: 50px;
+    align-self: center;
+    
+}
+
+
+.getstarted {
+    background-color: whitesmoke;
+    padding: 0px 0;
+    text-align: center;
+    padding-bottom: 50px;
+    padding-left: 50px;
+}
+
+.getstartedtitle h1 {
+    font-size: 60px;
+    margin-bottom: 50px;
+}
+
+.steps {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 50px;
+}
+
+.step {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.numimg {
+    width: 80px;
+    height: 80px;
+    background-size: contain;
+    background-repeat: no-repeat;
+    
+    margin-left: 20px;
+    
+}
+
+.step-text {
+    text-align: left;
+    width: 80%;
+    
+}
+
+.step-text h1 {
+    font-size: 30px;
+    margin: 0;
+}
+
+.step-text p {
+    font-size: 20px;
+    margin: 10px 0 0;
+}
+
+.num1img { background-image: url('image/circle-1.png'); }
+.num2img { background-image: url('image/circle-2.png'); }
+.num3img { background-image: url('image/circle-3.png'); }
+.num4img { background-image: url('image/circle-4.png'); }
+.num5img { background-image: url('image/circle-5.png'); }
+
+
+#step2{
+    flex-direction: row-reverse;
+   
+}
+
+#step2-text{
+    
+    text-align: right;
+}
+
+
+
+#step4{
+    flex-direction:  row-reverse;
+    
+}
+
+#step4-text{
+    
+    text-align: right;
+}

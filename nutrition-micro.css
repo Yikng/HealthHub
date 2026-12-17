@@ -1,0 +1,185 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f4f4;
+}
+
+.container {
+    width: 90%;
+    margin: 0 auto;
+    padding: 20px;
+    max-width: 1200px;
+}
+
+.section {
+    background-color: white;
+    margin-bottom: 20px;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+.img-hero {
+    position: relative;
+}
+
+.img-title {
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    color: #f4f4f4;
+    text-align: center;
+    padding: 10px;
+}
+
+.vit {
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.vit1 {
+    text-align: center;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.vit1 img {
+    height: 300px;
+    display: block;
+    margin: auto;
+    border-radius: 10px
+}
+
+.vit2 {
+    border: 3px solid #ccc;
+    padding: 20px;
+    width: 90%;
+    margin: 0 auto;
+    margin-bottom: 20px;
+}
+
+.vit2 h4 {
+    font-size: 26px;
+}
+
+.vit2 p {
+    margin-top: -20px;
+}
+
+.vit2 ul {
+    padding: 0;
+    margin-top: 30px;
+}
+
+.vit2 li {
+    margin-bottom: 10px;
+}
+
+.min1 {
+    display: flex;
+    align-items: center;
+}
+
+.min1 img {
+    margin-right: 20px;
+    width: 40%;
+    height: 40%;
+    border-radius: 10px;
+}
+
+.min1 h3 {
+    margin-top: 0;
+    font-size: 26px;
+    padding-left: 20px;
+}
+
+.min1 ul {
+    padding-left: 40px;
+    margin-top: 30px;
+}
+
+.min1 li {
+    margin-bottom: 20px;
+}
+
+.min1-text {
+    margin: auto;
+}
+
+/* List Style Position for .vit2 and .min1 */
+.vit2 ul, .min1 ul {
+    list-style-position: inside;
+}
+
+/* Box Sizing for .vit2 */
+.vit2 {
+    box-sizing: border-box;
+}
+
+/* Flex Wrap for .min1 */
+.min1 {
+    flex-wrap: wrap;
+}
+
+/* Responsive Adjustments */
+@media (max-width: 768px) {
+    .container {
+        width: 100%;
+        padding: 10px;
+    }
+
+    .img-title {
+        font-size: 20px;
+    }
+
+    .vit2 h4, .min1 h3 {
+        font-size: 22px;
+    }
+
+    .vit2 p, .min1 ul {
+        margin-top: 0;
+    }
+
+    .min1 {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+
+    .min1 img, .min1 h3 {
+        width: 100%;
+        height: auto;
+        margin-right: 0;
+        padding-left: 0;
+    }
+
+    .min1 ul {
+        padding-left: 20px;
+    }
+
+    .min1-text {
+        margin: 20px 0;
+    }
+
+    .img-hero img {
+        height: 200px;
+    }
+
+    .img-title {
+        font-size: 16px;
+    }
+
+    .vit1 img {
+        height: auto;
+        width: 100%;
+    }
+
+    .vit2 {
+        width: 100%;
+        padding: 10px;
+    }
+}

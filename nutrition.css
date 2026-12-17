@@ -1,0 +1,119 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #ffffff;
+}
+
+.title-section {
+    background-color: #ffffff;
+    text-align: center;
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 10px;
+}
+
+.title-section h1 {
+    margin: 0;
+    font-size: 36px;
+    color: #000000;
+    text-shadow: 5px 5px 5px rgba(0, 0, 0, 0.5);
+}
+
+.card {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    width: 100%;
+    max-width: 1500px;
+    background-color: #ffffff;
+    margin: 20px 2px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    overflow: hidden;
+    text-align: left;
+    border: 4px solid rgb(0, 0, 0);
+    border-radius: 25px;
+}
+
+.card-content {
+    padding: 20px;
+    flex: 1;
+}
+
+.card-content h2 {
+    font-size: 40px;
+    margin-bottom: 10px;
+}
+
+.card-content p {
+    font-size: 25px;
+    margin-bottom: 50px;
+}
+
+.card-content button {
+    padding: 15px 20px;
+    background-color: #fff;
+    border: 2px solid #333;
+    border-radius: 100px;
+    font-weight: 800;
+    font-size: 15px;
+    font-family: 'Poppins', sans-serif;
+    cursor: pointer;
+    transition: background-color 0.3s, color 0.3s, transform 0.3s;
+}
+
+.card-content button a {
+    text-decoration: none;
+    color: inherit;
+}
+
+.card-content button:hover {
+    background-color: #2f4f4f;
+    color: #fff;
+    transform: scale(1.1);
+}
+
+.card-image {
+    flex: 0 0 600px; /* Adjust this value to increase the image width */
+    max-width: 1000px;
+}
+
+.card-image img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+@media (max-width: 768px) {
+    .card {
+        flex-direction: column;
+        align-items: center;
+        height:930px;
+    }
+
+    .card-content {
+        padding: 10px; /* Reduce padding for smaller screens */
+        text-align: center; /* Center align text for smaller screens */
+    }
+
+    .card-content h2 {
+        font-size: 30px;
+    }
+
+    .card-content p {
+        font-size: 20px;
+        margin-bottom: 20px; /* Reduce bottom margin */
+    }
+
+    .card-content button {
+        font-size: 12px;
+        padding: 10px 15px;
+        margin-bottom: 10px; /* Add bottom margin for spacing */
+    }
+
+    .card-image {
+        width: 100%;
+        padding: 10px; /* Add padding for consistency */
+    }
+}

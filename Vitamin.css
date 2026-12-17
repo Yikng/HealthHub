@@ -1,0 +1,281 @@
+html, body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f4f4;
+}
+
+.content {
+    padding: 20px;
+    margin: 0 auto;
+}
+.intro {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 20px;
+}
+.intro .text {
+    flex: 2;
+    margin-right: 20px;
+    font-size: 25px;
+    margin-left: 20px;
+}
+.intro .image {
+    flex: 1;
+}
+.intro img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 10px;
+}
+.vitamin-section {
+    display: inline-block;
+    border-bottom: 1px solid #333;
+    margin-left: 20px;
+    font-size: 25px;
+}
+.section h3 {
+    font-size: 25px;
+    margin-top: 0;
+}
+.section p {
+    font-size: 16px;
+}
+.types {
+    margin: 20px 0;
+    font-size: 20px;
+    margin-left: 38px;
+}
+.vitamin-group {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    flex-wrap: wrap;
+}
+.vitamin-group .item {
+    flex: 1;
+    min-width: 250px;
+    margin: 10px;
+    text-align: center;
+}
+.vitamin-group img {
+    width: 250px;
+    height: 350px;
+    border-radius: 10px;
+    object-fit: cover;
+}
+.FontSize {
+    font-size: 28px;
+    margin-top: 0;
+}
+.water-soluble .vitamin-item {
+    display: flex;
+    align-items: center;
+    margin-bottom: 20px;
+}
+.water-soluble .vitamin-item img {
+    width: 500px;
+    height: 280px;
+    border-radius: 5px;
+    margin: 0 20px;
+    margin-left: 85px;
+    margin-right: 28px;
+    object-fit: cover;
+}
+.water-soluble .vitamin-item .text {
+    max-width: 600px;
+    margin-left: 90px;
+    font-size: 18px;
+}
+.water-soluble .vitamin-item .text2 {
+    max-width: 600px;
+    margin-left: 150px;
+    font-size: 18px;
+}
+.benefits {
+    text-align: center;
+    margin: 20px 0;
+    background-color: #545454; 
+}
+.benefits h2 {
+    font-size: 28px;
+}
+.benefits .benefit-items {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 70px;
+}
+.benefits .benefit-items .benefit-item {
+    background-color: #efefef; 
+    color: black;
+    margin-bottom: 35px;
+    margin-top: 25px;
+    padding: 10px;
+    border-radius: 10px;
+    max-width: 300px;
+    width: 300px; 
+    height: 289px;
+}
+.BfontSize {
+    color: white;
+    font-size: 35px;
+    margin-top: 0;
+}
+.benefits .benefit-items .benefit-item img {
+    margin-top: 25px;
+    width: 50px;
+    height: 50px;
+}
+.vitamin-intake, .absorption-tips {
+    text-align: center;
+    margin: 20px 0;
+}
+.vitamin-intake h2, .absorption-tips h2 {
+    font-size: 28px;
+}
+.vitamin-intake .intake-items, .absorption-tips .absorption-items {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.intake-items :hover {
+    background-color: #BCBBBD;
+    color:black;
+}
+.intake-item, .absorption-item {
+    text-align: left;
+}
+.intake-item img, .absorption-item img {
+    width: 180px;
+    height: 300px;
+    object-fit: cover;
+}
+
+.intake-item {
+    position: relative;
+    display: flex;
+    justify-content: space-between;
+    margin-top: 25px;
+    margin: auto;
+}
+
+.intake-item {
+    background-color: #000000;
+    color: white;
+    width: 550px;
+    height: 300px; 
+}
+
+.intake-item:nth-child(1),
+.absorption-item:nth-child(1) {
+    top: 0;
+    left: 0;
+}
+
+.intake-item:nth-child(2),
+.absorption-item:nth-child(2) {
+    top: 0;
+    right: 0;
+}
+
+.intake-item:nth-child(3),
+.absorption-item:nth-child(3) {
+    bottom: 0;
+    left: 0;
+}
+
+.intake-item:nth-child(4),
+.absorption-item:nth-child(4) {
+    bottom: 0;
+    right: 0;
+}
+
+.box-content {
+    padding: 20px;
+    flex:1;
+}
+
+.intake-item img {
+    width: 170px;
+    height: 270px;
+    margin: auto;
+    margin-left: 25px;
+    object-fit: cover;
+}
+
+.intake-item h3 {
+    margin-top: 25px;
+    font-size: 25px;
+}
+
+.intake-item p {
+    font-size: 18px;
+}
+.box-content {
+    padding: 20px;
+    flex: 1; /* Make the content take up all the space vertically */
+}
+
+.absorption-items {
+    display: flex;
+    justify-content: space-between; /* Arrange boxes horizontally at equal intervals */
+}
+
+.absorption-item {
+    display: flex;
+    flex-direction: column; /* Set the content inside the box to align vertically */
+    background-color: #302D33;
+    color: white;
+    width: 250px; 
+    height: 300px; 
+    border-radius: 10px;
+    overflow: hidden; /* Hide overflow if there is too much content */
+}
+
+.absorption-item :hover {
+    background-color: #BCBBBD;
+    color:black;
+}
+.absorption-items :hover {
+    height: 300px;
+    padding: 12px;
+    cursor: pointer;
+    scale: 1.1;
+}
+/* Adjusting the style of headings and paragraphs */
+.absorption-item h3,
+.absorption-item p {
+    margin: 0;
+}
+
+@media (max-width: 768px) {
+    .intro, .vitamin-group, .water-soluble .vitamin-item, .benefits .benefit-items, .vitamin-intake .intake-items, .absorption-tips .absorption-items {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .water-soluble .vitamin-item img,
+    .intake-item img,
+    .absorption-item img {
+        max-width: 100%;
+        margin: 10px 0;
+    }
+
+    .intro .text {
+        margin: 0 0 20px 0;
+        text-align: center;
+    }
+
+    header {
+        flex-direction: column;
+    }
+
+    nav ul {
+        flex-direction: column;
+        align-items: center;
+    }
+}

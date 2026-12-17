@@ -1,0 +1,228 @@
+body {
+    margin: 0;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+
+
+.header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    height: auto;
+    background-color: whitesmoke;
+    padding: 0 50px;
+    padding-bottom: 30px;
+    padding-top: 30px;
+}
+
+.header-text {
+    max-width: 50%;
+}
+
+.headerimg2{
+    width: 550px;
+    height: 450px;
+    background-size: cover;
+    background-repeat: no-repeat;
+    margin: 10px;
+    background-image: url('image/Cardio-1.png');
+    
+}
+
+.header-text h1 {
+    font-size: 50px;
+    margin: 0;
+}
+
+.header-text h2 {
+    font-size: 30px;
+    margin-top: 10px;
+}
+
+.header-text p {
+    font-size: 20px;
+    margin-top: 40px;
+}
+
+.benefit {
+    background-color: darkgray;
+    padding-bottom: 80px;
+    text-align: center;
+}
+
+.benefit h1 {
+    font-size: 70px;
+    margin-bottom: 50px;
+    text-align: center;
+}
+
+.content {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.box {
+    background-color: white;
+    border-radius: 20px;
+    width: 250px;
+    padding: 20px;
+    text-align: center;
+}
+
+.heartimg, .weightimg, .staminaimg, .mentalimg {
+    width: 80px;
+    height: 80px;
+    background-size: cover;
+    background-repeat: no-repeat;
+    margin: 0 auto 20px;
+}
+
+.heartimg {
+    background-image: url('image/cardio-logo.png');
+}
+
+.weightimg {
+    background-image: url('image/cardio-logo2.png');
+}
+
+.staminaimg {
+    background-image: url('image/cardio-logo3.png');
+}
+
+.mentalimg {
+    background-image: url('image/cardio-logo4.png');
+}
+
+.type-of-cardio {
+    background-color: whitesmoke;
+    
+}
+
+.typetitle h1 {
+    font-size: 70px;
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.cardio-container {
+    display: flex;
+    flex-direction: column;
+    gap: 50px;
+}
+
+.run, .cycle, .swim, .hiit {
+    display: flex;
+    align-items: center;
+    padding: 0 50px;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.runimg, .cycleimg, .swimimg {
+    width: 400px;
+    height: 300px;
+    background-size: cover;
+    background-repeat: no-repeat;
+    flex-shrink: 0;
+}
+
+.runimg {
+    background-image: url('image/cardio-running.jpg');
+}
+
+.cycleimg {
+    background-image: url('image/cardio-cycling.jpg');
+}
+
+.swimimg {
+    background-image: url('image/cardio-swimming.jpg');
+}
+
+.hiitvid {
+    width: 400px;
+    height: 300px;
+    border-radius: 20px;
+    flex-shrink: 0;
+}
+
+#line{
+    
+    width :97%;
+    height: 7px;
+    background-color: black;
+    margin-top: 50px;
+    align-self: center;
+    
+}
+
+.run-text, .cycle-text, .swim-text, .hiit-text {
+    flex: 1;
+    font-size: 20px;
+}
+
+.hiit-text {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.hiit-text #line {
+    width: 100%;
+    height: 7px;
+    background-color: black;
+}
+
+.getstarted {
+    background-color: whitesmoke;
+    padding-bottom: 50px;
+    text-align: center;
+}
+
+.getstartedtitle h1 {
+    font-size: 70px;
+    margin-bottom: 50px;
+}
+
+.steps {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 50px;
+}
+
+.step {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.numimg {
+    width: 80px;
+    height: 80px;
+    background-size: contain;
+    background-repeat: no-repeat;
+}
+
+.step-text {
+    text-align: left;
+}
+
+.step-text h1 {
+    font-size: 30px;
+    margin: 0;
+}
+
+.step-text p {
+    font-size: 20px;
+    margin: 10px 0 0;
+}
+
+.num1img { background-image: url('image/circle-1.png'); }
+.num2img { background-image: url('image/circle-2.png'); }
+.num3img { background-image: url('image/circle-3.png'); }
+.num4img { background-image: url('image/circle-4.png'); }
+.num5img { background-image: url('image/circle-5.png'); }

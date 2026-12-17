@@ -1,0 +1,198 @@
+.header {
+    height: 400px;
+    background-color: aqua;
+    background-image: url(image/gym.jpg);
+    background-size: cover;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: white;
+}
+
+.header-text h1 {
+    margin: 0;
+    font-size: 50px;
+    
+}
+
+.header-text h2 {
+    margin: 5px 0 0;
+}
+
+.header-text #line1 {
+    margin: 30px auto 0;
+    width: 1000px;
+    height: 2px;
+    background-color: white;
+}
+
+.header-text p {
+    margin: 5px 0 0;
+    font-size: 20px;
+}
+
+.intro {
+    background-color: lightgray;
+    padding: 30px 100px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+.imagecontainer {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    margin-bottom: 30px;
+}
+
+.imagecontainer div {
+    width: 100px;
+    height: 100px;
+    background-size: cover;
+    background-position: center;
+}
+
+.runimg {
+    background-image: url("image/fitness-logo.png");
+}
+
+.liftimg {
+    background-image: url("image/fitness-logo2.png");
+}
+
+.stretchimg {
+    background-image: url("image/fitness-logo3.png");
+}
+
+.intro-text {
+    font-size: 22px;
+}
+
+section {
+    display: flex;
+    flex-direction: column;
+    gap: 50px;
+    padding: 50px 100px;
+}
+
+.cardio, .muscle, .stretch {
+    display: flex;
+    gap: 20px;
+    background-color: whitesmoke;
+    align-items: center;
+    padding: 20px;
+}
+
+.cardioimg, .muscleimg, .stretching-img {
+    width: 50%;
+    height: 600px;
+    background-size: contain;
+    background-repeat: no-repeat;
+}
+
+.cardioimg {
+    background-image: url(image/fitness-cardio.jpg);
+}
+
+.muscleimg {
+    background-image: url(image/fitness-muscle.jpg);
+}
+
+.stretching-img {
+    background-image: url(image/fitness-stretching.jpg);
+}
+
+.cardio-text, .muscle-text, .stretch-text {
+    width: 50%;
+    text-align: center;
+    letter-spacing: 2px;
+    
+}
+
+
+
+
+
+.cardio-text h1, .muscle-text h1, .stretch-text h1 {
+    margin: 0;
+    font-size: 32px;
+    padding-top: 30px;
+}
+
+.cardio-text p, .muscle-text p, .stretch-text p {
+    margin: 30px 0 0;
+    font-size: 22px;
+}
+
+.cardio-text a, .muscle-text a, .stretch-text a {
+    display: inline-block;
+    margin-top: 50px;
+    font-size: 22px;
+    text-decoration: none;
+    color: darkblue;
+    border-bottom: 2px solid darkblue;
+}
+
+.cardio-text #line2, .muscle-text #line3, .stretch-text #line4 {
+    width: 100%;
+    height: 7px;
+    background-color: black;
+    margin-top: 220px;
+}
+
+.footer {
+    padding: 20px;
+    background-color: darkblue;
+    color: azure;
+    text-align: center;
+}
+
+@media (max-width: 768px) {
+
+    .imagecontainer {
+        flex-direction: row; 
+    }
+
+    .imagecontainer div {
+        width: 80px; 
+        height: 80px;
+    }
+
+    .header {
+        height: 300px; 
+    }
+
+    .header-text h1 {
+        font-size: 40px; 
+    }
+
+    .header-text p {
+        font-size: 18px; 
+    }
+
+    section {
+        padding: 30px 50px; 
+    }
+
+    .cardioimg, .muscleimg, .stretching-img {
+        height: 300px; 
+
+    }
+
+    .cardio-text, .muscle-text, .stretch-text {
+        font-size: 18px; 
+    }
+
+    .cardio-text a, .muscle-text a, .stretch-text a {
+        font-size: 18px; 
+    }
+
+    .cardio-text p, .muscle-text p, .stretch-text p {
+        font-size: 15px; 
+        padding-left: 5px;
+    }
+}

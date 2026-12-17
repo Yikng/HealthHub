@@ -1,0 +1,320 @@
+body{
+    margin:0;
+}
+
+
+
+
+
+.header {
+    height: 500px;
+    background-color: aqua;
+    background-image: url(image/stretch5.jpg);
+    background-size: contain;
+    
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: white;
+}
+
+.header-text h1 {
+    margin: 0;
+    font-size: 40px;
+}
+
+.header-text h2 {
+    margin: 5px 0 0;
+    font-size: 25px;
+}
+
+.header-text #line1 {
+    margin: 30px auto 0;
+    width: 1000px;
+    height: 2px;
+    background-color: white;
+}
+
+.header-text p {
+    margin: 5px 0 0;
+    font-size: 17px;
+}
+
+.intro{
+    margin: 0;
+    min-height: 150px;
+    background-color: lightgray;
+    display: flex;
+    align-items: center;
+   
+
+}
+
+.intro h2{
+    margin: 0;
+    padding-left: 80px;
+    margin-bottom: 20px;
+    margin-top: 20px;
+
+}
+
+.benefit{
+    min-height: 1100px;
+    background-color: whitesmoke;
+    margin: 0;
+    
+  
+}
+
+.box-container{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    gap: 50px;
+    
+}
+
+
+
+
+.benefit-title h1{
+    padding: 20px;
+    text-align: center;
+    font-size: 60px;
+}
+
+.box{
+    max-width: 600px;
+    background-color: black;
+    color: whitesmoke;
+    padding: 30px;
+    border-radius: 30px;
+    font-size: 15px;
+    display: flex;
+    align-items: center;
+     
+    
+}
+
+
+
+
+.fleximg{
+
+    height: 200px;
+    width: 300px;
+    background: url(image/Stretching-2.png);
+    background-size: contain;
+    background-position: center;
+    background-repeat: no-repeat;
+    margin-right: 30px;
+}
+
+.tensionimg{
+
+    height: 200px;
+    width: 300px;
+    background: url(image/Stretching-3.png);
+    background-size: contain;
+    background-position: center;
+    background-repeat: no-repeat;
+    margin-right: 30px;
+}
+
+
+.injuryimg{
+
+    height: 200px;
+    width: 300px;
+    background: url(image/Stretching-4.png);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size :contain;
+    
+
+    margin-right: 30px;
+}
+
+.circulationimg{
+
+    height: 200px;
+    width: 300px;
+    background: url(image/Stretching-5.png);
+    background-size: contain;
+    background-position: center;
+    background-repeat: no-repeat;
+    margin-right: 30px;
+}
+
+.postureimg{
+
+    height: 200px;
+    width: 300px;
+    background: url(image/Stretching-6.png);
+    background-size: contain;
+    background-position: center;
+    background-repeat: no-repeat;
+    margin-right: 30px;
+}
+
+#box5{
+    align-self: center;
+    margin-bottom: 30px;
+}
+
+#line1{
+    
+    width :97%;
+    height: 7px;
+    background-color: black; 
+    margin-top: 50px;
+    
+    margin-left: auto;
+    margin-right: auto;
+    
+    
+    
+}
+
+.type{
+    min-height: 2000px;
+    background-color: whitesmoke;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+}
+
+.type-box{
+    
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    margin-right: 50px;
+    padding: 0 50px;
+    gap: 10px;
+}
+
+
+.type-title{
+    align-self: center;
+    margin-top: 0px;
+    
+}
+
+.type-title h1{
+    margin: 0;
+    font-size: 60px;
+    padding: 30px;
+}
+
+.staticimg{
+    height: 300px;
+    width: 400px;
+    background: url(image/Stretching-7.png);
+    background-size: cover;
+    float: left;
+    margin-right: 50px;
+    
+}
+
+.dynamicimg{
+    height: 300px;
+    width: 400px;
+    background: url(image/Stretching-8.png);
+    background-size: cover;
+    float: left;
+    margin-left: 50px;
+    
+}
+
+.ballisticimg{
+    height: 250px;
+    width: 400px;
+    background: url(image/Stretching-9.png);
+    background-size: cover;
+    float: left;
+    margin-right: 50px;
+    
+}
+
+.pnfimg{
+    height: 250px;
+    width: 400px;
+    background: url(image/Stretching-10.jpg);
+    background-size: cover;
+    float: left;
+    margin-left: 50px;
+    
+}
+
+.passiveimg{
+    height: 300px;
+    width: 300px;
+    background: url(image/Stretching-11.png);
+    background-size: cover;
+    float: left;
+    margin-right: 50px;
+    
+}
+
+
+
+.type-text{
+    width:60%;
+    font-size: 20px;
+}
+
+#dynamic{
+    
+    flex-direction: row-reverse
+}
+
+#pnf{
+   
+    flex-direction: row-reverse
+}
+
+#line2{
+    
+    width :97%;
+    height: 7px;
+    background-color: black;
+    margin-top: 20px;
+    align-self: center;
+    
+}
+
+.technique {
+    background-color: whitesmoke;
+    padding-bottom: 50px;
+    text-align: center;
+}
+
+.technique h1 {
+    font-size: 60px;
+    margin-bottom: 50px;
+    text-align: center;
+}
+
+.content {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    gap: 20px;
+
+}
+
+.tbox {
+    background-color: darkgray;
+    border-radius: 20px;
+    width: 200px;
+    padding: 20px;
+    text-align: center;
+}
+
+.txt{
+    font-size: 20px;
+    color: white;
+}

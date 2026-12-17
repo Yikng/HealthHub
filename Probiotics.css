@@ -1,0 +1,172 @@
+html, body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f4f4;
+}
+
+.intro {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 20px;
+}
+.intro .text {
+    flex: 2;
+    margin-right: 20px;
+    font-size: 25px;
+    margin-left: 20px;
+}
+.intro .image {
+    flex: 1;
+}
+.intro img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 10px;
+}
+.probiotic-section {
+    display: inline-block;
+    border-bottom: 1px solid #333;
+}
+.section h3 {
+    font-size: 25px;
+    margin-top: 0;
+}
+.section p {
+    font-size: 16px;
+}
+.types {
+    margin: 20px 0;
+    font-size: 18px;
+}
+.probiotic-group {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    flex-wrap: wrap;
+    gap: 146.5px;
+}
+.probiotic-group .item {
+    flex: 1;
+    min-width: 250px;
+    margin: 10px;
+    text-align: center;
+}
+.probiotic-group img {
+    width: 280px;
+    height: 350px;
+    border-radius: 10px;
+    object-fit: cover;
+}
+.probiotic-group1 h2 {
+    font-size: 30px;
+    margin-top: 0;
+}
+.fermented-foods {
+    margin: 20px 0;
+}
+.fermented-foods h2 {
+    font-size: 30px;
+    margin-bottom: 20px;
+}
+.fermented-foods .food-item {
+    background-color: #000;
+    color: #fff;
+    padding: 20px;
+    margin-bottom: 10px;
+    border-radius: 5px;
+}
+.fermented-foods :hover{
+    background-color: #BCBBBD;
+    color:black;
+}
+.fermented-foods .food-item h3 {
+    margin-top: 0;
+    margin-bottom: 10px;
+    font-size: 20px;
+}
+.fermented-foods .food-item p {
+    margin: 0;
+}
+.benefits {
+    text-align: center;
+    margin: 20px 0;
+    background-color: #545454; 
+}
+.benefits h2 {
+    font-size: 28px;
+}
+.benefits .benefit-items {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 80px;
+}
+.benefits .benefit-items .benefit-item {
+    background-color: #efefef; 
+    color: black;
+    margin-bottom: 35px;
+    margin-top: 25px;
+    padding: 10px;
+    border-radius: 10px;
+    max-width: 300px;
+    width: 300px; 
+    height: 289px;
+}
+.BenefitFont  h2 {
+    color: white;
+    font-size: 35px;
+    margin-top: 15px;
+    text-align: center;
+}
+.benefits .benefit-items .benefit-item img {
+    margin-top: 25px;
+    width: 50px;
+    height: 50px;
+}
+.incorporate-section {
+    background-color: #f4f4f4;
+    text-align: center;
+    margin: 20px 0;
+}
+.incorporate-section h2 {
+    font-size: 28px;
+}
+.incorporate-steps {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 20px;
+    max-width: 800px;
+    margin: 0 auto;
+}
+.incorporate-steps .step {
+    display: flex;
+    align-items: flex-start;
+    gap: 20px;
+}
+.incorporate-steps .step img {
+    width: 55px;
+    height: 55px;
+}
+.incorporate-steps h3{
+    font-size: 18px;
+}
+.incorporate-steps .step-content {
+    flex: 1;
+}
+.incorporate-steps .step-reverse {
+    display: flex;
+    flex-direction: row-reverse;
+}
+.incorporate-steps .content-align-left {
+    text-align: left;
+}
+.incorporate-steps .content-align-right {
+    text-align: right;
+}
+.row-reverse {
+    flex-direction: row-reverse;
+}
+

@@ -1,0 +1,115 @@
+html, body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f6f6f6;
+}
+
+.hero {
+    background-image: url('https://i0.wp.com/post.healthline.com/wp-content/uploads/2021/04/supplements-vitamins-pills-1296x728-header.jpg?w=1155&h=1528');
+    background-size: cover;
+    background-position: center;
+    color: white;
+    text-align: center;
+    padding: 100px 20px;
+}
+.hero h2 {
+    font-size: 36px;
+    margin: 0;
+}
+.hero p {
+    font-size: 18px;
+}
+.content {
+    padding: 20px;
+}
+.card {
+    background-color: white;
+    padding: 20px;
+    border-radius: 5px;
+    margin: 20px 0;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.card img {
+    max-width: 550px;
+    border-radius: 5px;
+}
+.card .card-content {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    flex: 1;
+    padding: 0 20px;
+}
+.card h3 {
+    font-size: 26px;
+    margin-top: 0;
+}
+.card p {
+    font-size: 20px;
+}
+.card .learn-more {
+    padding: 10px 20px;
+    background-color: #333;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+    align-self: flex-start;
+}
+.card .learn-more-right {
+    align-self: flex-end;
+}
+.card .learn-more:hover {
+    background-color: #555;
+}
+.reverse {
+    flex-direction: row-reverse;
+}
+.reverse .card-content {
+    text-align: right;
+}
+
+@media (max-width: 768px) {
+    .hero {
+        padding: 50px 10px;
+    }
+    .hero h2 {
+        font-size: 28px;
+    }
+    .hero p {
+        font-size: 16px;
+    }
+    .card {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+    .reverse {
+        flex-direction: column;
+    }
+    .card img {
+        width: 100%;
+        max-width: none;
+    }
+    .card .card-content {
+        padding: 10px 0;
+        text-align: left;
+    }
+    .reverse .card-content {
+        text-align: left;
+    }
+    .card h3 {
+        font-size: 22px;
+    }
+    .card p {
+        font-size: 18px;
+    }
+    .card .learn-more {
+        align-self: flex-start;
+    }
+    .card .learn-more-right {
+        align-self: flex-start;
+    }
+}
